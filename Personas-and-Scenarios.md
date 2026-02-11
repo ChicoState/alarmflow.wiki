@@ -8,6 +8,7 @@ Jane Doe is a college student that is having trouble waking up on time as stress
 
 ## Persona 2: Mark Miller
 
+![Mark Miller](https://www.freepik.com/free-photo/young-businessman-happy-expression_1010798.htm#fromView=keyword&page=1&position=3&uuid=c9867cf5-cf05-4c1a-b7c7-ef0e1f2a0a2d&query=Business+man)
 Mark Miller works as a marketing manager and has early morning meetings with clients because clients are across different time zones. Missing these meetings could lead to losing important accounts. He commutes by train, so he needs to be out by a specific time. He sets 8 alarms each morning with a 5-minute interval. 
 He finds the iPhone alarms set up chunky for this purpose and wishes it were efficient. Also, he wants to avoid having his alarms sound on a train because he forgot to turn them off in the morning.
 

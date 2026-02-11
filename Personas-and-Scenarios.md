@@ -2,8 +2,6 @@
 
 Persona 1: Jane Doe
 
-
-***
 Jane Doe is a college student that is having trouble waking up on time as stress from working part time at McDonalds, worried as she does not trust her normal alarm to wake her up. She is looking for an alternative alarm that will certainly wake her up!
 
 
@@ -23,6 +21,9 @@ Jane Doe is a college student that is having trouble waking up on time as stress
 
 > Marketing Analyst at a mid-size tech company
 > Master’s student in Business Analytics (evening program)> `Maya is a first-generation grad student that works out early because it’s the only time she can reliably protect for herself. Missing a workout throws off her energy, focus, and mood for the entire day. She also values her sleep, so mornings are a battle she sometimes loses.
+
+
+***
 
 
 # Scenario

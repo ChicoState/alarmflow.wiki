@@ -3,7 +3,6 @@
 ## Persona 1: Jane Doe
 ![vertical-shot-thoughtful-curly-female-student-holds-digital-tablet-notebook-goes-university-wears-knitted-yellow-sweater-skirt-focused-away-stands-outdoors-against-urban-background (1)](https://github.com/user-attachments/assets/5f185abb-9ec9-4831-a616-1ca034ddc9aa)
 
-![alt](https://www.freepik.com/free-photo/vertical-shot-thoughtful-curly-female-student-holds-digital-tablet-notebook-goes-university-wears-knitted-yellow-sweater-skirt-focused-away-stands-outdoors-against-urban-background_24800378.htm#fromView=image_search_similar&page=1&position=0&uuid=2741e078-c1ce-4554-a718-cc3163d0886b&query=black+dstudent+woman)
 Jane Doe is a college student that is having trouble waking up on time as stress from working part time at McDonalds, worried as she does not trust her normal alarm to wake her up. She is looking for an alternative alarm that will certainly wake her up!
 
 

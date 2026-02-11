@@ -40,20 +40,20 @@ Master’s student in Business Analytics (evening program)> `Maya is a first-gen
 Coming home and going to sleep right after a long shift Jane finds herself waking up to her alarm Jane tends to snooze it as she’s half asleep and ends up delaying when she should wake up. This causes her to be late to class or miss entirely when she’s supposed to wake up. She finds that the alarm fails to wake her up completely, and needs the alarm to be more interactive and attention demanding than just pushing a button. So she believes that doing a math equation or typing a long random word like “onomatopoeia” would really require her to lock in and wake up in the morning to start her day. 
 
 
-## Scenario: Mark Miller
+## Scenario: Mark Miller - Quick setup and Turn off remaining alarms
 
 Mark wants to set 6 alarms starting at 6am and ending at 6:25am with a 5-minute interval. It is 1am and he is already in bed, exhausted from a long day. He wants to open the app, input the start time, end time, and interval, and have all 6 alarms created instantly, no tapping through 6 separate alarm screens.
 	Mark’s first alarm goes off at 6am. He still has alarms set for 6:40am that have not gone off yet. Last week, he forgot to turn off his remaining alarms and one blared loudly in a quiet train car. That’s an embarrassing experience he does not want to repeat. Before heading out the door, he wants to turn off all alarms with a single tap so he can commute in peace without worrying about his phone going off.
 
 
-## Scenario: Dom Grady
+## Scenario: Dom Grady - Mornings when he absolutely can't oversleep
 	
 It’s a Thursday night and Dom has a game on Saturday, he has had some good practices lately and the coaching staff is thinking about promoting him to 2nd string. Tomorrow's practice is HUGE for his college career and he CANNOT be late. In the past he used the iPhone alarm app and he has accidentally set his alarm for PM instead of AM and sometimes he even presses snooze while he is still half asleep because the snooze feature is too easy to press.
 	
 Dom is a party animal and is always sleeping late so he never wants to get up early and he is a master of snoozing his alarm in his sleep because all it takes is a press of a button on the screen and sometimes you can get lucky and snooze it while sleeping. Dom needs a way to reassure that he cannot simply just press the snooze button on accident and something needs to be done in order to snooze the alarm.
 
 
-## Scenario: Maya Rodriguez 
+## Scenario: Maya Rodriguez - A reassuring alarm to help her stick to her morning routine
 
 It’s a weeknight and Maya is getting ready for bed after a long day of work and class. She knows that tomorrow morning starts early, since she plans to work out before heading into the office. She says that mornings are the only time she can consistently make space for herself, and when she misses her workout, “the rest of my day just feels off.” Because her schedule is so tight, waking up late would mean skipping the gym and starting the day already stressed.
 

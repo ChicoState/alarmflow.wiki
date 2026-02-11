@@ -2,32 +2,32 @@
 
 Persona 1: Jane Doe
 
-Jane Doe is a college student that is having trouble waking up on time as stress from working part time at McDonalds, worried as she does not trust her normal alarm to wake her up. She is looking for an alternative alarm that will certainly wake her up!
+> Jane Doe is a college student that is having trouble waking up on time as stress from working part time at McDonalds, worried as she does not trust her normal alarm to wake her up. She is looking for an alternative alarm that will certainly wake her up!
 
 
 ## Persona 2: Mark Miller
 
-	Mark Miller works as a marketing manager and has early morning meetings with clients because clients are across different time zones. Missing these meetings could lead to losing important accounts. He commutes by train, so he needs to be out by a specific time. He sets 8 alarms each morning with a 5-minute interval. 
-	He finds the iPhone alarms set up chunky for this purpose and wishes it were efficient. Also, he wants to avoid having his alarms sound on a train because he forgot to turn them off in the morning.
+> Mark Miller works as a marketing manager and has early morning meetings with clients because clients are across different time zones. Missing these meetings could lead to losing important accounts. He commutes by train, so he needs to be out by a specific time. He sets 8 alarms each morning with a 5-minute interval. 
+
+> He finds the iPhone alarms set up chunky for this purpose and wishes it were efficient. Also, he wants to avoid having his alarms sound on a train because he forgot to turn them off in the morning.
 
 
 ## Persona 3: Dom Grady
 	
-	Dom Grady is a 19 year old student athlete at the University of Michigan. He is the 3rd string quarterback and LOVES to party, he often oversleeps his morning classes/team workouts because he is out late partying and forgets to set his alarms or he just spams the snooze option. If he continues to miss class he could be in jeopardy of failing and also if he keeps missing practice he will never become the starting quarterback! He is always out partying and needs a quick way to set his alarms or make the snooze option harder
+> Dom Grady is a 19 year old student athlete at the University of Michigan. He is the 3rd string quarterback and LOVES to party, he often oversleeps his morning classes/team workouts because he is out late partying and forgets to set his alarms or he just spams the snooze option. If he continues to miss class he could be in jeopardy of failing and also if he keeps missing practice he will never become the starting quarterback! He is always out partying and needs a quick way to set his alarms or make the snooze option harder
 
 
 ## Persona 4: Maya Rodriguez 
 
-	Marketing Analyst at a mid-size tech company
-Master’s student in Business Analytics (evening program)
-Maya is a first-generation grad student that works out early because it’s the only time she can reliably protect for herself. Missing a workout throws off her energy, focus, and mood for the entire day. She also values her sleep, so mornings are a battle she sometimes loses.
+> Marketing Analyst at a mid-size tech company
+> Master’s student in Business Analytics (evening program)> `Maya is a first-generation grad student that works out early because it’s the only time she can reliably protect for herself. Missing a workout throws off her energy, focus, and mood for the entire day. She also values her sleep, so mornings are a battle she sometimes loses.
 
 
 # Scenario
 
 ## Scenario: Jane finds herself snoozing alarms
 
-	Coming home and going to sleep right after a long shift Jane finds herself waking up to her alarm Jane tends to snooze it as she’s half asleep and ends up delaying when she should wake up. This causes her to be late to class or miss entirely when she’s supposed to wake up. She finds that the alarm fails to wake her up completely, and needs the alarm to be more interactive and attention demanding than just pushing a button. So she believes that doing a math equation or typing a long random word like “onomatopoeia” would really require her to lock in and wake up in the morning to start her day. 
+> Coming home and going to sleep right after a long shift Jane finds herself waking up to her alarm Jane tends to snooze it as she’s half asleep and ends up delaying when she should wake up. This causes her to be late to class or miss entirely when she’s supposed to wake up. She finds that the alarm fails to wake her up completely, and needs the alarm to be more interactive and attention demanding than just pushing a button. So she believes that doing a math equation or typing a long random word like “onomatopoeia” would really require her to lock in and wake up in the morning to start her day. 
 
 
 ## Scenario: Mark Miller

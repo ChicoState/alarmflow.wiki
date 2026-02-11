@@ -1,9 +1,13 @@
 # Personas
 
 ## Persona 1: Jane Doe
+
+<img src="https://github.com/user-attachments/assets/5f185abb-9ec9-4831-a616-1ca034ddc9aa" width="400">
+
+
 ![vertical-shot-thoughtful-curly-female-student-holds-digital-tablet-notebook-goes-university-wears-knitted-yellow-sweater-skirt-focused-away-stands-outdoors-against-urban-background (1)](https://github.com/user-attachments/assets/5f185abb-9ec9-4831-a616-1ca034ddc9aa)
 
-Jane Doe is a college student that is having trouble waking up on time as stress from working part time at McDonalds, worried as she does not trust her normal alarm to wake her up. She is looking for an alternative alarm that will certainly wake her up!
+Jane Doe is a college student that is balancing both education and work. Currently using her job to fund her education, and she finds it important to wake up on time. Jane is having trouble waking up on time as stress from working her part time job at McDonalds takes a toll on her. She does not trust her normal alarm to wake her up and is looking for an alternative that will do the job!
 
 
 ## Persona 2: Mark Miller

@@ -1,4 +1,5 @@
 # Personas
+![alt](url)
 
 ## Persona 1: Jane Doe
 
@@ -12,6 +13,8 @@ He finds the iPhone alarms set up chunky for this purpose and wishes it were eff
 
 
 ## Persona 3: Dom Grady
+![vertical-shot-thoughtful-curly-female-student-holds-digital-tablet-notebook-goes-university-wears-knitted-yellow-sweater-skirt-focused-away-stands-outdoors-against-urban-background (1)](https://github.com/user-attachments/assets/5f185abb-9ec9-4831-a616-1ca034ddc9aa)
+![alt](url)
 	
 Dom Grady is a 19 year old student athlete at the University of Michigan. He is the 3rd string quarterback and LOVES to party, he often oversleeps his morning classes/team workouts because he is out late partying and forgets to set his alarms or he just spams the snooze option. If he continues to miss class he could be in jeopardy of failing and also if he keeps missing practice he will never become the starting quarterback! He is always out partying and needs a quick way to set his alarms or make the snooze option harder
 

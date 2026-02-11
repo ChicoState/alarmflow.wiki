@@ -24,6 +24,8 @@ Dom Grady is a 19 year old student athlete at the University of Michigan. He is 
 
 ## Persona 4: Maya Rodriguez 
 
+<img src="https://github.com/user-attachments/assets/8464769c-3589-4819-bfb7-39ff8f29da2c" width="400">
+
 Marketing Analyst at a mid-size tech company
 Master’s student in Business Analytics (evening program)> `Maya is a first-generation grad student that works out early because it’s the only time she can reliably protect for herself. Missing a workout throws off her energy, focus, and mood for the entire day. She also values her sleep, so mornings are a battle she sometimes loses.
 

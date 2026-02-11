@@ -2,7 +2,7 @@
 
 ## Persona 1: Jane Doe
 
-<img src="https://github.com/user-attachments/assets/5f185abb-9ec9-4831-a616-1ca034ddc9aa" width="400">
+<img src="https://github.com/user-attachments/assets/5f185abb-9ec9-4831-a616-1ca034ddc9aa" width="200">
 
 Jane Doe is a college student that is balancing both education and work. Currently using her job to fund her education, and she finds it important to wake up on time. Jane is having trouble waking up on time as stress from working her part time job at McDonalds takes a toll on her. She does not trust her normal alarm to wake her up and is looking for an alternative that will do the job!
 

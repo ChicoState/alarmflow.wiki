@@ -2,7 +2,7 @@
 
 Persona 1: Jane Doe
 
-	Jane Doe is a college student that is having trouble waking up on time as stress from working part time at McDonalds, worried as she does not trust her normal alarm to wake her up. She is looking for an alternative alarm that will certainly wake her up!
+Jane Doe is a college student that is having trouble waking up on time as stress from working part time at McDonalds, worried as she does not trust her normal alarm to wake her up. She is looking for an alternative alarm that will certainly wake her up!
 
 
 ## Persona 2: Mark Miller

@@ -1,5 +1,4 @@
 # Personas
-![alt](url)
 
 ## Persona 1: Jane Doe
 

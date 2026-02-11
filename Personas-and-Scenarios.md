@@ -34,8 +34,8 @@ Coming home and going to sleep right after a long shift Jane finds herself wakin
 
 ## Scenario: Mark Miller
 
-Mark’s first alarm goes off at 6am. He still has alarms set for 6:40am that have not gone off yet. Last week, he forgot to turn off his remaining alarms and one blared loudly in a quiet train car. That’s an embarrassing experience he does not want to repeat. 
-Before heading out the door, he want to turn off all alarms with a single tap so he can commute in peace without worrying about his phone going off.
+Mark wants to set 6 alarms starting at 6am and ending at 6:25am with a 5-minute interval. It is 1am and he is already in bed, exhausted from a long day. He wants to open the app, input the start time, end time, and interval, and have all 6 alarms created instantly, no tapping through 6 separate alarm screens.
+	Mark’s first alarm goes off at 6am. He still has alarms set for 6:40am that have not gone off yet. Last week, he forgot to turn off his remaining alarms and one blared loudly in a quiet train car. That’s an embarrassing experience he does not want to repeat. Before heading out the door, he wants to turn off all alarms with a single tap so he can commute in peace without worrying about his phone going off.
 
 
 ## Scenario: Dom Grady

@@ -4,6 +4,7 @@
 
 Our team want to discover the needs of our user, we aim to effectively 
 (1 paragraph)
+
 !!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
 
 ## Methods
@@ -20,6 +21,7 @@ good to list the 10 different lists, how many ppl preformed the evaluation "our 
 ## Findings
 
 outcomes of the research, what was the raw data that we generated from the results.
+
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
 
 ## Conclusions

@@ -14,7 +14,7 @@ we are going ot detail how we did this for our project --> how you arrived at th
 (1 paragraph)
 
 heuristic evolution
-good to list the 10 different lists, how many ppl preformed the evaluation "our team preformed a heuristic evolution (n = 4), and describe which competitors we evaluated    
+good to list the 10 different lists, how many ppl preformed the evaluation "our team preformed a heuristic evolution (n = 4)", and describe which competitors we evaluated    
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
 

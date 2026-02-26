@@ -21,6 +21,17 @@
 
 **Executive Summary**
 
+1. bold concepts that we don't want our readers to miss
+2. key take aways that are actionable meaning discoveries
+3. report that shouldn't be scientific approach, concise summary of the full report, and focussing on that one person to and should be more for
+ 
+outline:
+(brief sentence)
+* Competitive Analysis
+* Heuristic evaluation
+* new personas/scenarios reflect
+* sketches and diagrams 
+
 !!!Put phase I Executive Summary here!!!
 
 [Full phase I report](phaseI/)

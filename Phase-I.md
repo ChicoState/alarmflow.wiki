@@ -8,7 +8,7 @@ Our team want to discover the needs of our user, we aim to effectively
 
 ## Methods
 
-competitive Analysis
+competitive Analysis``
 we are going ot detail how we did this for our project --> how you arrived at the conclusion, and why we decided on which our main competitors were. how was it we judged the answer to each competitors
 (1 paragraph)
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!

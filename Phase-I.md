@@ -2,14 +2,20 @@
 
 ## Introduction
 
+Our team want to discover the needs of our user, we aim to effectively 
+(1 paragraph)
 !!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
 
 ## Methods
 
+competitive Analysis
+we are going ot detail how we did this for our project --> how you arrived at the conclusion, and why we decided on which our main competitors were. how was it we judged the answer to each competitors
+(1 paragraph)
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
 
 ## Findings
 
+outcomes of the research
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
 
 ## Conclusions

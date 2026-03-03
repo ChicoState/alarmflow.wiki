@@ -4,6 +4,8 @@
 
 !!!Brief introduction to the project and the problem it is intended to solve!!!
 
+Alarmflow is looking to solve the issue of waking up on time and setting multiple alarms!
+
 ## UX Team Members
 
 * **[Omar Rivas]([UX Journal](https://github.com/ChicoState/ux-oerivas-star))** - working on the summary

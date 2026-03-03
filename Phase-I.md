@@ -15,6 +15,8 @@ competitive Analysis
 we are going into detail how we did this for our project --> how you arrived at the conclusion, and why we decided on which our main competitors were. how was it we judged the answer to each competitors
 (1 paragraph)
 
+MENTION HOW AND WHY WE CHOOSE THE COMPETITORS
+
 heuristic evolution
 good to list the 10 different lists, how many ppl preformed the evaluation "our team preformed a heuristic evolution (n = 4)", and describe which competitors we evaluated    
 

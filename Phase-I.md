@@ -12,7 +12,7 @@ setting the context, descirbe what the focus, narrowing in what the focus of wha
 ## Methods
 
 competitive Analysis
-we are going ot detail how we did this for our project --> how you arrived at the conclusion, and why we decided on which our main competitors were. how was it we judged the answer to each competitors
+we are going into detail how we did this for our project --> how you arrived at the conclusion, and why we decided on which our main competitors were. how was it we judged the answer to each competitors
 (1 paragraph)
 
 heuristic evolution

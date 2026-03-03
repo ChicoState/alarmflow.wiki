@@ -8,7 +8,7 @@ Alarmflow is an alarm app that creates clusters of alarms to ensure you wake up 
 
 ## UX Team Members
 
-* **[Omar Rivas]([UX Journal](https://github.com/ChicoState/ux-oerivas-star))** - working on the home page
+* **[Omar Rivas]([UX Journal](https://github.com/ChicoState/ux-oerivas-star))** - working on the breif intro(home page) & Caveats (Phase I)
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!

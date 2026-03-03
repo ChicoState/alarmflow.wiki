@@ -34,9 +34,6 @@ the so what of the findings, start talking about the design/requirements that we
 
 Places in our research that we couldn't replicate
 
-* selecting competitors: we didn't evaluate the top competitors that we are unaware of / so for alarmFlow we didn't buy the alarm clocks
+* Selecting Competitors: The team evaluated iPhones' clock app as the main competitor due to popularity. We did not comprehensively analyze the market for competitors with a similar vision as us, nor did we look at major alarm apps available on the app store. We also did not download any apps that require a subscription or any traction of money, despite apps that potential have similar features. As a result the team could develop solutions in our app that are already address and solved for.
 
-* heuristic evaluation: we are all college students and in a computer related degree
-
-
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+* heuristic evaluation: The UX team consists of college students pursing computer related degrees, and taking a Usability Engineering course. Its because of these preconceived ideas that we can overlook usability issues of being too tech savvy or rating certain elements of our competitors too highly because of our familiarity with the app. This could impact the accuracy of our evaluation.  

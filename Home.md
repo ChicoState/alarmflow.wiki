@@ -2,9 +2,7 @@
 
 # AlarmFlow
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
-
-Alarmflow is an alarm app that creates clusters of alarms to ensure you wake up in the morning. Having trouble snoozing your alarm when you wake up? Is it a hassle to set up multiple alarms before bed? Within a few clicks of a button, Alarmflow is looking to solve your issue!
+Alarmflow is designed in mind to ensure users wake up on time in the morning. People struggle with oversleeping, Alarmflow tackles that problem by creating a sequence of alarms to combat snoozing through your alarms. The app simplifies and neatly handles the process of creating a cluster alarms, reducing the actions to a couple clicks. 
 
 ## UX Team Members
 

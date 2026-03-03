@@ -34,6 +34,6 @@ the so what of the findings, start talking about the design/requirements that we
 
 Places in our research that we couldn't replicate
 
-* Selecting Competitors: The team evaluated iPhones' clock app as the main competitor due to popularity. We did not comprehensively analyze the market for competitors with a similar vision as us, nor did we look at major alarm apps available on the app store. We also did not download any apps that require a subscription or any traction of money, despite apps that potential have similar features. As a result the team could develop solutions in our app that are already address and solved for.
+* Selecting Competitors: The team evaluated the iPhone's clock app as the main competitor due to popularity. We did not comprehensively analyze the market for competitors with a similar vision to ours, nor did we look at major alarm apps available on the app store. We also did not download any apps that require a subscription or any transaction of money, despite apps that potentially have similar features. As a result, the team could develop solutions in our app that are already addressed and solved for.
 
 * heuristic evaluation: The UX team consists of college students pursing computer related degrees, and taking a Usability Engineering course. Its because of these preconceived ideas that we can overlook usability issues of being too tech savvy or rating certain elements of our competitors too highly because of our familiarity with the app. This could impact the accuracy of our evaluation.  

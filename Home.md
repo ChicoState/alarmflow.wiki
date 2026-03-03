@@ -8,7 +8,7 @@ Alarmflow is looking to solve the issue of waking up on time and setting multipl
 
 ## UX Team Members
 
-* **[Omar Rivas]([UX Journal](https://github.com/ChicoState/ux-oerivas-star))** - working on the summary
+* **[Omar Rivas]([UX Journal](https://github.com/ChicoState/ux-oerivas-star))** - working on the home page
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!

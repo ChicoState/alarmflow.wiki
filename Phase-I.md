@@ -30,6 +30,8 @@ outcomes of the research, what was the raw data that we generated from the resul
 
 ## Conclusions
 
+You can write about personas based on what you found in the findings. Relate your findings to what you are going to be be doing in future sprints. (cite your 
+
 the so what of the findings, start talking about the design/requirements that we have done during this sprint --> sketches and diagrams / personas and scenarios
 
 !!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
@@ -37,6 +39,9 @@ the so what of the findings, start talking about the design/requirements that we
 ## Caveats
 
 Places in our research that we couldn't replicate
+
+Need to work on user data and how we didn't talk to any users. 
+* User data: 
 
 * Selecting Competitors: The team evaluated the iPhone's clock app as the main competitor due to popularity. We did not comprehensively analyze the market for competitors with a similar vision to ours, nor did we look at major alarm apps available on the app store. We also did not download any apps that require a subscription or any transaction of money, despite apps that potentially have similar features. As a result, the team could develop solutions in our app that are already addressed and solved for.
 

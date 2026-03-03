@@ -5,6 +5,8 @@
 Our team want to discover the needs of our user, we aim to effectively 
 (1 paragraph)
 
+setting the context, descirbe what the focus, narrowing in what the focus of what the first sprint is, how you can get advantage agianst others competieors
+
 !!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
 
 ## Methods

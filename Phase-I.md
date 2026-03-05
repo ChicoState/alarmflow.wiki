@@ -11,9 +11,12 @@ setting the context, descirbe what the focus, narrowing in what the focus of wha
 
 ## Methods
 
-competitive Analysis
-we are going into detail how we did this for our project --> how you arrived at the conclusion, and why we decided on which our main competitors were. how was it we judged the answer to each competitors
-(1 paragraph)
+
+Competitive Analysis
+A competitive analysis was conducted to understand the strengths and weaknesses of existing products in the alarm market where AlarmFlow is entering, and to identify opportunities for differentiation. When selecting competitors, representative products were chosen from three categories to broadly cover products that target users are likely to actually use: mobile apps, physical devices, and smart devices. Specifically, the analysis covered four products: (1) Clock (iPhone standard alarm), (2) Dream Sky Compact Digital Alarm Clock (a low-priced physical alarm clock), (3) Hatch Restore 3 (a high-priced smart alarm device 2025 model), and (4) Alarmy (an alarm-specialized mobile app). For each product, we created a comparison grid based on five perspectives: “Strengths,” “Weaknesses,” “Quality Level (Low to High),” “Price,” and “Platform.” Evaluations were based on official websites, App Store reviews, and actual usage experiences.
+
+Heuristic Evaluation
+A heuristic evaluation was conducted on the iPhone's standard alarm app “Clock,” a primary competitor of AlarmFlow. The purpose of the evaluation was to systematically identify usability issues in the existing alarm experience and pinpoint specific areas AlarmFlow should improve. We used Jakob Nielsen's 10 Usability Heuristics as evaluation criteria. For each heuristic, we scored it out of 10 points from the perspective of the user goal “Users set and manage multiple alarms to ensure they wake up in the morning,” and described the issues and their rationale. The 10 items are as follows: (1) Visibility of System Status, (2) Match Between the System and the Real World, (3) User Control and Freedom, (4) Consistency and Standards, (5) Error Prevention, (6) Recognition Rather than Recall, (7) Flexibility and Efficiency of Use, (8) Aesthetic and Minimalist Design, (9) Help Users Recognize, Diagnose, and Recover from Errors, (10) Help and Documentation.
 
 MENTION HOW AND WHY WE CHOOSE THE COMPETITORS
 

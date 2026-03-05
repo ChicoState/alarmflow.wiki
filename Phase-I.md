@@ -16,6 +16,7 @@ A competitive analysis was conducted to understand the strengths and weaknesses 
 
 ### Heuristic Evaluation
 A heuristic evaluation was conducted by the team of four members on the iPhone's standard alarm app “Clock,” a primary competitor of AlarmFlow. The purpose of the evaluation was to systematically identify usability issues in the existing alarm experience and pinpoint specific areas AlarmFlow should improve. We used Jakob Nielsen's 10 Usability Heuristics as evaluation criteria. For each heuristic, we scored it out of 10 points from the perspective of the user goal “Users set and manage multiple alarms to ensure they wake up in the morning,” and described the issues and their rationale. The 10 items are as follows: (1) Visibility of System Status, (2) Match Between the System and the Real World, (3) User Control and Freedom, (4) Consistency and Standards, (5) Error Prevention, (6) Recognition Rather than Recall, (7) Flexibility and Efficiency of Use, (8) Aesthetic and Minimalist Design, (9) Help Users Recognize, Diagnose, and Recover from Errors, (10) Help and Documentation.
+
 <!-- 
 competitive Analysis\
 we are going into detail how we did this for our project --> how you arrived at the conclusion, and why we decided on which our main competitors were. how was it we judged the answer to each competitors (1 paragraph)\

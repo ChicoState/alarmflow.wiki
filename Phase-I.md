@@ -30,6 +30,14 @@ good to list the 10 different lists, how many ppl preformed the evaluation "our 
 
 ## Findings
 
+### Competitor Analysis Findings
+1. **Clock (iPhone Standard Alarm)** - Free and pre-installed on iOS, featuring diverse alarm sounds and additional functions like world clock and stopwatch. However, its snooze function sometimes fails to operate as expected, and setting multiple alarms requires manual configuration. Quality was rated as moderate.
+2. **Dream Sky Compact Digital Alarm Clock** - A simple, easy-to-set physical device, but lacks multiple alarm settings or special features, priced at around $20. Quality was rated low, failing to adequately meet the needs of digital-age users.
+3. **Hatch Restore 3** - Highly customizable, offering sleep sounds, light functions, and multiple alarm settings, with high quality. However, its high price of $169.99, combined with the requirement for an app and subscription to use all features, creates a significant cost barrier.
+4. **Alarmy** - Allows setting tasks like solving math problems or taking photos to stop the alarm, providing robust mechanisms to ensure waking up. Free to use with iOS and Android support. However, the alarm continues sounding until the task is completed, raising concerns about battery drain.
+Overall, none of the existing competing products possessed the feature to “automatically generate multiple alarms by specifying start time, end time, and interval.”
+
+
 outcomes of the research, what was the raw data that we generated from the results.
 
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!

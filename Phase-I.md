@@ -2,12 +2,7 @@
 
 ## Introduction
 
-Our team want to discover the needs of our user, we aim to effectively 
-(1 paragraph)
-
-setting the context, descirbe what the focus, narrowing in what the focus of what the first sprint is, how you can get advantage agianst others competieors
-
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+Our product, Alarm Flow, addresses the problem of oversleeping and bad alarm habits that prevent users from waking up on time. Many users rely on multiple alarms or excessive snoozing of one alarm that can lead to rushed and stressed mornings. In this first sprint we focused on discovering the needs and behaviors of potential users as well as analyzed competing alarm applications to identify gaps in the current market. After evaluations, we will differentiate ourselves through a simplified structured sequence of clustered alarms. This phase focused on identifying pain points and turning those insights into clear design strategies that can position Alarm Flow in a successful place in the alarm app market.
 
 ## Methods
 

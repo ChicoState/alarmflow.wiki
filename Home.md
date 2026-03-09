@@ -21,7 +21,7 @@ Alarmflow is designed in mind to ensure users wake up on time in the morning. Pe
 **Executive Summary**
 
 * **No competitor offers automatic multi-alarm generation**
-> Competitive Analysis revealed that among the four competitor products examined, none offered the feature to “automatically generate multiple alarms by specifying start time, end time, and interval.” This is AlarmFlow's key differentiator, making it the most important finding to communicate to stakeholders.
+*** Competitive Analysis revealed that among the four competitor products examined, none offered the feature to “automatically generate multiple alarms by specifying start time, end time, and interval.” This is AlarmFlow's key differentiator, making it the most important finding to communicate to stakeholders.
 * **The biggest usability gap in current alarm apps is efficiency**
 
 ***

@@ -35,8 +35,6 @@ outline:
 * new personas/scenarios reflect
 * sketches and diagrams 
 
-!!!Put phase I Executive Summary here!!!
-
 [Full phase I report](https://github.com/ChicoState/alarmflow/wiki/Phase-I)
 
 # Phase II: Refining interaction and designing wireframes

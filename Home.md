@@ -6,7 +6,7 @@ Alarmflow is designed in mind to ensure users wake up on time in the morning. Pe
 
 * **[Omar Rivas]([UX Journal](https://github.com/ChicoState/ux-oerivas-star))** - worked on the brief intro(home page), Caveats & Conclusion (Phase 1)
 * **[Naruki Fujita]([UX Journal](https://github.com/ChicoState/ux-Naruki-F))** - worked on executive summary, setting links ("Personas and Scenarios", "Sketches and Diagrams", "Phase I"), and Methods & Findings (Phase I)
-* **[Edgar Castellanos]([UX Journal](https://github.com/ChicoState/ux-edcast11))** - Introduction
+* **[Edgar Castellanos]([UX Journal](https://github.com/ChicoState/ux-edcast11))** - Introduction (Phase I)
 * **[Jackson Carlock]([UX Journal](https://github.com/ChicoState/ux-jbcarlock))** - 
 
 # User-Centered Design Artifacts
@@ -27,6 +27,8 @@ Alarmflow is designed in mind to ensure users wake up on time in the morning. Pe
 * **Users across different lifestyles share the same core need: setting multiple alarms quickly and reliably.**
 > Personas and Scenarios analysis revealed that users consistently find the time-consuming process of manually setting multiple alarms inconvenient, regardless of whether they are college students, marketing managers, or student athletes. These results confirm that AlarmFlow's core feature that is automatic multi-alarm generation addresses a universal challenge.
 * **Our research has limitations.**
+> We did not conduct user interviews, and in selecting competing products, we did not include paid apps that may already address some of these issues. Furthermore, as students, our level of technical proficiency may have influenced the scores in our heuristic evaluation.
+
 [Full phase I report](https://github.com/ChicoState/alarmflow/wiki/Phase-I)
 
 # Phase II: Refining interaction and designing wireframes

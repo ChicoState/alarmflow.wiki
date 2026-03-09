@@ -1,4 +1,4 @@
 # Sketches
 
-![Sketches](https://github.com/user-attachments/assets/1a835f6e-87ca-4179-a5e4-1f850db82b2d)
-!!!Give context by explaining each sketch image!!!
+![Sketches](https://github.com/user-attachments/assets/25fe553e-7df7-40c6-8838-93cb78b39226)
+UX team converged our designs, and here is the final hand-drawn UI design. This UI is the process of adding an alarm.

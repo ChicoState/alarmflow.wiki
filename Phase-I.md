@@ -57,8 +57,6 @@ Phase I prioritized an issue that we found for many users: the inability to wake
 
 ## Caveats
 
-Places in our research that we couldn't replicate
-
 * User Data: The team didn't get any user data, meaning we didn't interview anybody nor did we send out surveys, or usability testing with potential users who depend on alarm apps in their day to day lives. We drew from experiences and discussions as a group with the alarm apps we are familiar with. This saved us on time and money to come up with ideas that guided us through our research phase but we sacrificed real user data.
 
 * Selecting Competitors: The team evaluated the iPhone's clock app as the main competitor due to popularity. We did not comprehensively analyze the market for competitors with a similar vision to ours, nor did we look at major alarm apps available on the app store. We also did not download any apps that require a subscription or any transaction of money, despite apps that potentially have similar features. As a result, the team could develop solutions in our app that are already addressed and solved for.

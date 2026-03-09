@@ -53,12 +53,7 @@ outcomes of the research, what was the raw data that we generated from the resul
 
 ## Conclusions
 
-You can write about personas based on what you found in the findings. Relate your findings to what you are going to be be doing in future sprints. (cite your 
-
-the so what of the findings, start talking about the design/requirements that we have done during this sprint --> sketches and diagrams / personas and scenarios
-
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
-
+Phase I prioritized an issue that we found for many users: the inability to wake up consistently. The goal became creating a reliable system that users can wake up to. Through our competitive analysis and heuristic evaluation, we found that alarm apps prioritize simplicity and familiarity to create an easier-to-use UI. In doing so, they trade efficiency, batch control, and error recovery, leaving users inadequately supported in creating their own system of alarms. This led us to reframe alarms as a structured wake-up flow rather than isolated alarms. Our personas and scenarios reflect users who need the simplicity of automating multiple alarms instead of setting each one individually. Our initial sketches and diagrams translate these discoveries into interface concepts that will be prototyped.
 
 ## Caveats
 

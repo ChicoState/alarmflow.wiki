@@ -23,7 +23,7 @@ Alarmflow is designed in mind to ensure users wake up on time in the morning. Pe
 * **No competitor offers automatic multi-alarm generation**
 > Competitive Analysis revealed that among the four competitor products examined, none offered the feature to “automatically generate multiple alarms by specifying start time, end time, and interval.” This is AlarmFlow's key differentiator, making it the most important finding to communicate to stakeholders.
 * **The biggest usability gap in current alarm apps is efficiency**
-> Heuristic evaluation of the iPhone Clock app revealed that setting and managing multiple alarms is inefficient. Users must create each alarm individually, with no batch creation, batch deletion, or undo functionality available.* new personas/scenarios reflect
+> Heuristic evaluation of the iPhone Clock app revealed that setting and managing multiple alarms is inefficient. Users must create each alarm individually, with no batch creation, batch deletion, or undo functionality available.
 * **Users across different lifestyles share the same core need: setting multiple alarms quickly and reliably.**
 > 
 [Full phase I report](https://github.com/ChicoState/alarmflow/wiki/Phase-I)

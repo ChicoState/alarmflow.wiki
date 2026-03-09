@@ -14,7 +14,7 @@ Alarmflow is designed in mind to ensure users wake up on time in the morning. Pe
 # User-Centered Design Artifacts
 
 * [Personas and Scenarios](https://github.com/ChicoState/alarmflow/wiki/Personas-and-Scenarios)
-* [Sketches and Diagrams](sketches/)
+* [Sketches and Diagrams](sketches/)](https://github.com/ChicoState/alarmflow/wiki/Sketches-and-Diagrams)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
 

@@ -27,7 +27,7 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 * **Users across different lifestyles share the same core need: setting multiple alarms quickly and reliably.**
 > Personas and Scenarios analysis revealed that users consistently find the time-consuming process of manually setting multiple alarms inconvenient, regardless of whether they are college students, marketing managers, or student athletes. These results confirm that AlarmFlow's core feature that is automatic multi-alarm generation addresses a universal challenge.
 * **Sketches for a streamlined 3-step alarm creation flow.**
-> We have done the hand-drawn UI for the alarm setup flow. Users can now configure start time, end time, and interval with just three taps, directly addressing the inefficiencies identified in the iPhone "Clock" app's heuristic evaluation. These sketches will serve as the foundation for the next phase: wireframe development.
+> We created a hand-drawn UI for the alarm setup flow. Users can now configure start time, end time, and interval with just three taps, directly addressing the inefficiencies identified in the iPhone "Clock" app's heuristic evaluation. These sketches will serve as the foundation for the next phase: wireframe development.
 * **Our research has limitations.**
 > We did not conduct user interviews, and in selecting competing products, we did not include paid apps that may already address some of these issues. Furthermore, as students, our level of technical proficiency may have influenced the scores in our heuristic evaluation.
 

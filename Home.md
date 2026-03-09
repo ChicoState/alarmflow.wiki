@@ -1,6 +1,6 @@
 # AlarmFlow
 
-Alarmflow is designed in mind to ensure users wake up on time in the morning. People struggle with oversleeping, Alarmflow tackles that problem by creating a sequence of alarms to combat snoozing through your alarms. The app simplifies and neatly handles the process of creating a cluster alarms, reducing the actions to a couple clicks. 
+AlarmFlow is designed in mind to ensure users wake up on time in the morning. People struggle with oversleeping, AlarmFlow tackles that problem by creating a sequence of alarms to combat snoozing through your alarms. The app simplifies and neatly handles the process of creating a cluster alarms, reducing the actions to a couple clicks. 
 
 ## UX Team Members
 

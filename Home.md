@@ -1,5 +1,3 @@
-!!! NOTE: Delete all parts of this file surrounded by three exclamation marks (including the exclamation marks themselves) and replace them with the appropriate content -- they are only instructions and shouldn't be in your report!!!
-
 # AlarmFlow
 
 Alarmflow is designed in mind to ensure users wake up on time in the morning. People struggle with oversleeping, Alarmflow tackles that problem by creating a sequence of alarms to combat snoozing through your alarms. The app simplifies and neatly handles the process of creating a cluster alarms, reducing the actions to a couple clicks. 

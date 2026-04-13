@@ -13,7 +13,7 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 * [Personas and Scenarios](https://github.com/ChicoState/alarmflow/wiki/Personas-and-Scenarios)
 * [Sketches and Diagrams](https://github.com/ChicoState/alarmflow/wiki/Sketches-and-Diagrams)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](https://github.com/ChicoState/alarmflow/wiki/Wireframes)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs

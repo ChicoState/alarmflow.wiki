@@ -66,7 +66,7 @@ The 11 responses fall into two groups based on the question asked.
 * *Out of scope for AlarmFlow.* Relative-time alarms, cooking interval timers, hands-free auto-stop, and larger UI requests fall outside AlarmFlow's defined use case of waking up in the morning. Relative timers and cooking workflows belong to a different product category (timer apps), and accessibility features such as larger UI elements, while important, were not prioritized for the initial implementation.
 * *Candidates for future expansion.* Per-alarm sound customization, day-of-week settings, and ring-count specification are compatible with AlarmFlow's core mechanic and could be added in a later phase without disrupting the start/end/interval workflow.
 
-**Role of Informal Feedback in this phase.** The informal feedback did not directly motivate new design changes in Phase II. However, it served two important purposes: it validated that the user concerns underlying our existing personas — particularly Mark's batch turn-off problem and Dom's snooze problem — are shared by users outside the project, and it gave us an explicit basis for scoping certain feature requests in or out of AlarmFlow's mission.
+**Role of Informal Feedback in this phase.** The informal feedback did not directly motivate new design changes in Phase II. However, it served two important purposes: it validated that the user concerns underlying our existing personas, particularly Mark's batch turn-off problem and Dom's snooze problem, are shared by users outside the project, and it gave us an explicit basis for scoping certain feature requests in or out of AlarmFlow's mission.
 
 
 ## Conclusions

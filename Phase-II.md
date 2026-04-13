@@ -12,15 +12,15 @@ A cognitive walkthrough is a method in which an external evaluator traces each s
 
 The evaluators were four undergraduate students (n=4) enrolled in the Usability Engineering course who were not involved in this project. Each evaluator selected one persona and scenario pair from our Phase I Personas and Scenarios and traced the steps required to achieve that goal on the sketch. The selections were:
 
-- Jesse Dalton — Mark Miller / "Quick setup and Turn off remaining alarms"
-- Zachariah Foelster — Mark Miller / "Quick setup and Turn off remaining alarms"
-- Kenai Toledo — Mark Miller / "Quick setup and Turn off remaining alarms"
-- Joshua Gonzalez — Jane Doe / "Jane finds herself snoozing alarms"
+* Jesse Dalton — Mark Miller / "Quick setup and Turn off remaining alarms"
+* Zachariah Foelster — Mark Miller / "Quick setup and Turn off remaining alarms"
+* Kenai Toledo — Mark Miller / "Quick setup and Turn off remaining alarms"
+* Joshua Gonzalez — Jane Doe / "Jane finds herself snoozing alarms"
 
 For each step, the evaluators answered the following two questions:
 
-- Will the user know what to do at this step?
-- If the user does the right thing, will the user know that they did the right thing and is making progress toward the goal?
+* Will the user know what to do at this step?
+* If the user does the right thing, will the user know that they did the right thing and is making progress toward the goal?
 
 Each evaluator completed the walkthrough independently and submitted a written document, which the UX team then collected and compared. The personas and scenarios used are documented in the "Personas and Scenarios" wiki page, and the cognitive walkthrough protocol follows the course's Cognitive Walkthrough assignment.
 

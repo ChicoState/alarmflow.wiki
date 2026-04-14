@@ -41,20 +41,25 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Executive Summary**
 
-> **Users were able to successfully complete tasks with the current design.**
-All evaluators completed their assigned scenarios in the Cognitive Walkthroughs, proving that the flow of the alarm app is intuitive for new users.
+**Users were able to successfully complete tasks with the current design.**
 
-> **Identified clarity issues with the usability.**
-Some users were confused with the "+" button and the term "interval" deeming both as ambiguous highlighting the lack of clarity, and commenting on the lack of navigation and error recovery options.
+> All evaluators completed their assigned scenarios in the Cognitive Walkthroughs, proving that the flow of the alarm app is intuitive for new users.
 
-> **Focusing on the design improvements from the feedback.**
-The wireframes moved to a dashboard-centered layout and clearer button labels in response to the walkthrough findings.
+**Identified clarity issues with the usability.**
 
-> **User feedback validated AlarmFlow's core value.**
-Informal feedback (n=11 responses) confirmed that users struggle with managing multiple alarms and snoozing, reinforcing the relevance of AlarmFlow's solution.
+>Some users were confused with the "+" button and the term "interval" deeming both as ambiguous highlighting the lack of clarity, and commenting on the lack of navigation and error recovery options.
 
-> **Feature scope was clarified through user input.**
-Feedback helped distinguish between requests already addressed by AlarmFlow (multi-alarm flows) and out-of-scope requests (e.g., timers, hands-free controls).
+**Focusing on the design improvements from the feedback.**
+
+>The wireframes moved to a dashboard-centered layout and clearer button labels in response to the walkthrough findings.
+
+**User feedback validated AlarmFlow's core value.**
+
+>Informal feedback (n=11 responses) confirmed that users struggle with managing multiple alarms and snoozing, reinforcing the relevance of AlarmFlow's solution.
+
+**Feature scope was clarified through user input.**
+
+>Feedback helped distinguish between requests already addressed by AlarmFlow (multi-alarm flows) and out-of-scope requests (e.g., timers, hands-free controls).
 
 [Full phase II report](https://github.com/ChicoState/alarmflow/wiki/Phase-II)
 
@@ -62,6 +67,6 @@ Feedback helped distinguish between requests already addressed by AlarmFlow (mul
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+!!!Put phase III Executive Summary here!!!
 
 [Full phase III report](phaseIII/)

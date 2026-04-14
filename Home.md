@@ -55,6 +55,7 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Feature scope was clarified through user input**
 >Feedback helped distinguish between requests already addressed by AlarmFlow (multi-alarm flows) and out-of-scope requests (e.g., timers, hands-free controls).
+
 [Full phase II report](https://github.com/ChicoState/alarmflow/wiki/Phase-II)
 
 # Phase III: Prototypes and User Testing

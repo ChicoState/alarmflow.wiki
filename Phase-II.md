@@ -101,6 +101,4 @@ There were limitations when the group faced when interpreting the findings. Duri
 
 Similarly the findings of the Informal Feedback was collected from a class of undergraduate software engineering students, and does not represent the diversity of potential users. Potentially making the feedback arrow sighted as the needs and behaviors this demographic may differ from users in our targeted demographic.
 
-Additionally, the Cognitive Walkthrough was conducted on sketches rather than a fully interactive prototype. This limits the ability to evaluate dynamic behaviors such as animations, transitions, and real-time system feedback, which may impact usability in a real implementation.
-
-Finally, the informal nature of the feedback collection means that responses were limited in depth and consistency, and not all participants answered both questions. Future work should include more structured user testing methods, such as usability testing with interactive prototypes and a broader participant pool, to validate and expand upon these findings.
+The Cognitive Walkthrough was evaluated through sketches instead of the ideal interactive prototypes. This lower fidelity design artifact limits what could be evaluated and does not truly represent the potential dynamic behavior. Thus the team loses out on the evaluation of usability features that will be in the real implementation. 

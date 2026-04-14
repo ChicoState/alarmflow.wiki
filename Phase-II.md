@@ -12,10 +12,10 @@ A cognitive walkthrough is a method in which an external evaluator traces each s
 
 The evaluators were four undergraduate students (n=4) enrolled in the Usability Engineering course who were not involved in this project. Each evaluator selected one persona and scenario pair from our Phase I Personas and Scenarios and traced the steps required to achieve that goal on the sketch. The selections were:
 
-* Jesse Dalton — Mark Miller / "Quick setup and Turn off remaining alarms"
-* Zachariah Foelster — Mark Miller / "Quick setup and Turn off remaining alarms"
-* Kenai Toledo — Mark Miller / "Quick setup and Turn off remaining alarms"
-* Joshua Gonzalez — Jane Doe / "Jane finds herself snoozing alarms"
+* Jesse Dalton - Mark Miller / "Quick setup and Turn off remaining alarms"
+* Zachariah Foelster - Mark Miller / "Quick setup and Turn off remaining alarms"
+* Kenai Toledo - Mark Miller / "Quick setup and Turn off remaining alarms"
+* Joshua Gonzalez - Jane Doe / "Jane finds herself snoozing alarms"
 
 For each step, the evaluators answered the following two questions:
 
@@ -68,11 +68,11 @@ The 11 responses received can be categorized into two groups based on the conten
 
 **Complaints about the current alarm (5 responses):** 
 
-Respondents expressed dissatisfaction with having to manually turn off multiple alarms one by one, the alarm volume not increasing over time, the snooze button being too easy to press even when half-asleep, wanting the alarm to stop automatically when their hands are occupied (e.x, while cooking), and wanting a feature to manually start the next interval when using the app as a cooking interval timer.
+Respondents expressed dissatisfaction with having to manually turn off multiple alarms one by one, the alarm volume not increasing over time, the snooze button being too easy to press even when half-asleep, wanting the alarm to stop automatically when their hands are occupied (e.g., while cooking), and wanting a feature to manually start the next interval when using the app as a cooking interval timer.
 
 **Desired Features (6 entries):** 
 
-Respondents requested features such as the ability to turn off all alarms in a flow with a single toggle, the ability to assign different sounds to each alarm in a sequence, day-of-the-week settings for each alarm, the option to specify whether an alarm rings once or multiple times, setting alarms based on relative time (e.x, "7 minutes from now"), and a larger UI.
+Respondents requested features such as the ability to turn off all alarms in a flow with a single toggle, the ability to assign different sounds to each alarm in a sequence, day-of-the-week settings for each alarm, the option to specify whether an alarm rings once or multiple times, setting alarms based on relative time (e.g., "7 minutes from now"), and a larger UI.
 
 **Correlation between the responses and AlarmFlow's scope:** 
 

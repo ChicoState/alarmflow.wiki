@@ -6,7 +6,7 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 * **[Omar Rivas](https://github.com/ChicoState/ux-oerivas-star)** - (Phase I) worked on the brief intro(home page), Caveats & Conclusion / (Phase II) Introduction, Conclusion, Executive Summary 
 * **[Naruki Fujita](https://github.com/ChicoState/ux-Naruki-F)** - (Phase I) worked on Executive Summary, setting links ("Personas and Scenarios", "Sketches and Diagrams", "Phase I"), and Methods & Findings. / (Phase II) Methods & Findings, Wireframes, and rewriting Executive Summary of Phase I.
-* **[Edgar Castellanos](https://github.com/ChicoState/ux-edcast11)** - worked on Introduction (Phase I)
+* **[Edgar Castellanos](https://github.com/ChicoState/ux-edcast11)** - (Phase I) worked on Introduction 
 * **[Jackson Carlock](https://github.com/ChicoState/ux-jbcarlock)** - 
 
 # User-Centered Design Artifacts

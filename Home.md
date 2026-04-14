@@ -41,7 +41,16 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+Users can successfully complete core tasks with the current design
+All evaluators (n=4) completed their assigned scenarios in the Cognitive Walkthroughs, indicating that the overall alarm flow is learnable for first-time users.
+Key usability issues were identified in clarity and control
+Users showed confusion around the "+" button, the term “interval,” and the lack of clear navigation and error recovery options.
+Design revisions focused on improving clarity and feedback
+Wireframes were updated to improve action visibility, refine terminology, and provide clearer system feedback and navigation controls.
+User feedback validated AlarmFlow’s core value
+Informal feedback (n=11 responses) confirmed that users struggle with managing multiple alarms and snoozing, reinforcing the relevance of AlarmFlow’s solution.
+Feature scope was clarified through user input
+Feedback helped distinguish between core features (multi-alarm flows) and out-of-scope requests (e.g., timers, hands-free controls).
 
 [Full phase II report](https://github.com/ChicoState/alarmflow/wiki/Phase-II)
 

@@ -44,11 +44,11 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 **Users were able to successfully complete tasks with the current design**
 >All evaluators completed their assigned scenarios in the Cognitive Walkthroughs, proving that flow of the alarm app is intuitive for new users.
 
-**Key usability issues were identified in clarity and control**
->Users showed confusion around the "+" button, the term “interval,” and the lack of clear navigation and error recovery options.
+**Identified clarity issues with the usability**
+>Some users were confused with the "+" button and the term “interval” deeming both as ambiguous highlighting the lack of clarity, and commenting on the lack of navigation and error recovery options.
 
-**Design revisions focused on improving clarity and feedback**
->Wireframes were updated to improve action visibility, refine terminology, and provide clearer system feedback and navigation controls.
+**Focusing on the design improvements from the feedback**
+>Wireframes were made to improve the system feedback when the user makes an action, navigation controls, and redefining terminology.
 
 **User feedback validated AlarmFlow’s core value**
 >Informal feedback (n=11 responses) confirmed that users struggle with managing multiple alarms and snoozing, reinforcing the relevance of AlarmFlow’s solution.

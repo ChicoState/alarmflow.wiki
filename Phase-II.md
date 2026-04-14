@@ -92,6 +92,7 @@ The responses obtained from Informal Feedback did not directly lead to design ch
 
 ## Conclusions
 
+Our primary goal of managing multiple alarms identified in Phase I validates our discoveries, as the results from Cognitive Walkthroughs proved the flow the app is intuitive. The evaluators successfully completed their assigned scenario's task on their own. Showing how first time users could easily be able to manage to create a bundle of alarms. That being said usability issues were identified, that suggest moderate design revisions. For example we had a "+" icon that some users described ambiguous meaning the team should focus on clearer affordances especially as a Primary Button. Other revisions should also be made about the like terminology of buttons like "interval" that should better a user's mental models, and a lack of recovering deleted alarms should be taken into account.
 
 
 ## Caveats

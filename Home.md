@@ -49,7 +49,7 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 >Some users were confused with the "+" button and the term "interval" deeming both as ambiguous highlighting the lack of clarity, and commenting on the lack of navigation and error recovery options.
 
-**Design improvements were made based on the feedback.**
+**Focusing on the design improvements from the feedback.**
 
 >The wireframes moved to a dashboard-centered layout and clearer button labels in response to the walkthrough findings.
 

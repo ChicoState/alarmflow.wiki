@@ -96,3 +96,11 @@ Our primary goal of managing multiple alarms identified in Phase I validates our
 
 
 ## Caveats
+
+There were limitations when the group faced when interpreting the findings. During the Cognitive Walkthrough each evaluator was an undergraduate student that is taking a usability engineering course. Our groups takes into consideration that there may be a bias due to a high familiarity and experience with interfaces. The results of having fewer usability issues not may not be reflective of the general public's interaction.
+
+Similarly the Informal Feedback the findings were collected from a class of undergraduate software engineering students, and as represent the full diversity of potential users. As a result, the findings may not fully capture the needs and behaviors of other demographics, such as working professionals or older users.
+
+Additionally, the Cognitive Walkthrough was conducted on sketches rather than a fully interactive prototype. This limits the ability to evaluate dynamic behaviors such as animations, transitions, and real-time system feedback, which may impact usability in a real implementation.
+
+Finally, the informal nature of the feedback collection means that responses were limited in depth and consistency, and not all participants answered both questions. Future work should include more structured user testing methods, such as usability testing with interactive prototypes and a broader participant pool, to validate and expand upon these findings.

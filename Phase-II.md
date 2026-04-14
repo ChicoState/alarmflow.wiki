@@ -103,6 +103,6 @@ The term "interval" caused confusion for two of four evaluators, but because the
 
 There were limitations the group faced when interpreting the findings. During the Cognitive Walkthrough each evaluator was an undergraduate student taking a usability engineering course. Our group takes into consideration that there may be a bias due to a high familiarity and experience with interfaces. The results may not be reflective of the general public's interaction.
 
-Similarly the findings of the Informal Feedback were collected from a class of undergraduate software engineering students, and does not represent the diversity of potential users. Potentially making the feedback arrow sighted as the needs and behaviors this demographic may differ from users in our targeted demographic.
+Similarly the findings of the Informal Feedback were collected from a class of undergraduate software engineering students, and do not represent the diversity of potential users. This may make the feedback narrowly focused, as the needs and behaviors this demographic may differ from users in our targeted demographic.
 
 The Cognitive Walkthrough was evaluated through sketches instead of the ideal interactive prototypes. This lower fidelity design artifact limits what could be evaluated and does not truly represent the potential dynamic behavior. Thus the team loses out on the evaluation of usability features that will be in the real implementation. 

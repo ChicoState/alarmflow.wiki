@@ -2,7 +2,7 @@
 
 ## Introduction
 
-
+The findings from Phase I highlighted the users having to manually manage multiple alarms, a usability gap that is present in existing alarm apps. So the team's last focus headed in the direction of building a good UI an app that gives more control to the user. Phase II wanted to create easy learnability by refining the design this was based on user-centered feedback. Conducting Cognitive Walkthroughs through evaluators and by gathering Informal Feedback from a classroom of undergraduate students. Taking the findings with the user goal in mind helped guide the development of wireframes, discovering usability issues, and verify effective design assumptions.
 
 ## Methods
 We conducted two research methods in this phase. Their respective objectives, subject selection, and implementation details are as follows.

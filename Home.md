@@ -48,10 +48,10 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 >Wireframes were made to improve the system feedback when the user makes an action, navigation controls, and redefining terminology.
 
 **User feedback validates AlarmFlow’s core value**
->Informal feedback responses (n=11) confirmed that users struggle with the managing and creation of multiple alarms, and with snoozing alarms, strengthening AlarmFlow’s end goal.
+>Informal feedback responses (n=11) confirmed that users struggle with the managing and creation of multiple alarms and with snoozing alarms, strengthens the relevance of AlarmFlow’s solution.
 
-**Feature scope was clarified through user input**
->Feedback helped distinguish between core features (multi-alarm flows) and out-of-scope requests (e.g., timers, hands-free controls).
+**Clarified features through user input**
+>Feedback helped bring new feature ideas that was distinguished into two categories core features (multi alarm flows) and requests (timers, hands free controls).
 
 
 [Full phase II report](https://github.com/ChicoState/alarmflow/wiki/Phase-II)

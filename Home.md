@@ -41,8 +41,8 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Executive Summary**
 
-Users can successfully complete core tasks with the current design
-All evaluators (n=4) completed their assigned scenarios in the Cognitive Walkthroughs, indicating that the overall alarm flow is learnable for first-time users.
+**Users can successfully complete core tasks with the current design**
+>All evaluators (n=4) completed their assigned scenarios in the Cognitive Walkthroughs, indicating that the overall alarm flow is learnable for first-time users.
 Key usability issues were identified in clarity and control
 Users showed confusion around the "+" button, the term “interval,” and the lack of clear navigation and error recovery options.
 Design revisions focused on improving clarity and feedback

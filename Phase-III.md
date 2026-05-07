@@ -20,4 +20,5 @@
 
 ## Caveats
 
-- low participate count 
+- low participate count
+- limited by having a non random sample of usability class that is not representative of general population

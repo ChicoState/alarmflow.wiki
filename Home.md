@@ -69,4 +69,4 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 !!!Put phase III Executive Summary here!!!
 
-[Full phase III report](phaseIII/)
+[Full phase III report](https://github.com/ChicoState/alarmflow/wiki/Phase-III)

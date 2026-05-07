@@ -1,5 +1,6 @@
 # Phase III: Prototypes and User Testing
 
+
 ## Introduction
 
 
@@ -8,8 +9,15 @@
 
 ## Findings
 
+- path
+- comments
+- task success: measure with % passed
+- (time on task): measure with (M = _, sd = _)
+- ratings: measure with (M = _, sd = _)
 
 ## Conclusions
 
 
 ## Caveats
+
+- low participate count 

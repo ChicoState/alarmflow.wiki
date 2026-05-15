@@ -12,6 +12,7 @@ We conducted multiple user testing sessions with a think-aloud protocol to gauge
 The stimuli used was the AlarmFlow Figma prototype, which simulated the core features of the application. The flows covered alarm set creation and alarm deletion. Task prompts were read by the moderator. Prior to starting, participants were assured that moderators were evaluating the application and not the participant. They were informed note taking would occur and that notes would be deleted afterwards. We had 6 participants, all from the class.
 
 Task 1 was: Set an alarm starting at 6:00 AM, ending at 6:25 AM, with a 5-minute interval
+
 Task 2 was: Delete an existing alarm set from the alarm list
 
 

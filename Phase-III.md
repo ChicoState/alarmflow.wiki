@@ -16,10 +16,6 @@ Task 2 was: Delete an existing alarm set from the alarm list
 
 
 
-
-Task 1: Create an alarm set
-
-
 ## Findings
 [Link to spreadsheet](https://docs.google.com/spreadsheets/d/1oTp4Ls-1BiF0FEUMyhbBWK6KWIh_b4ML/edit?gid=1829643123#gid=1829643123)
 

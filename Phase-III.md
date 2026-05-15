@@ -6,9 +6,15 @@ The findings from Phase II highlighted usability issues with the wireframe desig
 
 
 ## Methods
+We conducted multiple user testing sessions with a think-aloud protocol to gauge how well the current design supports real users. Participants were asked to think aloud as they worked through each task, narrating their actions, reactions, and any points of confusion. Participants completed three task-based scenarios: creating a sequence of alarms for waking up, setting multiple alarms for cooking tasks with different time intervals, and managing multiple alarms by turning them on or off and deleting them in bulk. During each task, the researcher recorded task completion, noted any errors or confusion, and documented observations about usability. After each task, participants rated the difficulty and satisfaction of the task on a 1–5 scale and provided brief explanations for their responses. At the end of the session, participants answered open-ended questions comparing the prototype to their current alarm app, as well as providing feedback on what they liked, disliked, and what features could be improved. All data collected remained anonymous, and no identifying information was linked to participant responses
+
+
+
+Task 1: Create an alarm set
 
 
 ## Findings
+[Link to spreadsheet](https://docs.google.com/spreadsheets/d/1oTp4Ls-1BiF0FEUMyhbBWK6KWIh_b4ML/edit?gid=1829643123#gid=1829643123)
 
 - path
 - comments

@@ -28,6 +28,8 @@ All six participants completed both tasks within the intended workflow, achievin
 | Ease of use | M = 4.33, SD = 1.03 | M = 4.67, SD = 0.82 |
 | Satisfaction | M = 4.00, SD = 0.89 | M = 4.17, SD = 0.75 |
 
+The variability in the ratings for Task 1 (SD = 1.03) was driven by two participants who rated usability as 3 out of 5. One of these ratings reflected a bug in the prototype rather than a design flaw; this participant reported that "the drop-down menu does not work." The other reflected a design preference; this participant stated that they "preferred to enter the time manually" rather than using a clock-style interface. Notably, manual entry was in fact supported: a keyboard icon on the time-setting screen toggled the input to numeric mode, mirroring the default behavior of the standard Android clock component. The participant did not discover this affordance during the session, which itself is a finding worth noting.
+
 ## Conclusions
 
 

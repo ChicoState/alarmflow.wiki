@@ -43,6 +43,8 @@ _Gaps in Customization_: The most frequently requested feature raised spontaneou
 
 When asked how the prototype compared to the apps they currently use, 4 out of 6 respondents answered that this prototype was equal to or better than existing solutions, citing efficiency in managing multiple alarms and the cleanliness of the UI. The remaining two gave more reserved evaluations. p05 stated, “I’m not sure if I’d switch,” adding that they would likely continue using both their current app and a physical clock. p06 said, “I can’t say either way,” noting that the prototype “lacks the features I want.”
 ## Conclusions
+The results of this study indicate that the core design of the prototype effectively supports the efficient management of multiple alarms. A 100% task success rate and consistently high ratings across both tasks confirm that the basic workflow is sound. Below, we first present the design elements supported by the data, followed by specific recommendations for improvement.
+
 
 
 ## Caveats

@@ -18,13 +18,15 @@ Task 2 was: Delete an existing alarm set from the alarm list
 
 
 ## Findings
-[Link to spreadsheet](https://docs.google.com/spreadsheets/d/1oTp4Ls-1BiF0FEUMyhbBWK6KWIh_b4ML/edit?gid=1829643123#gid=1829643123)
+**Quantitative Results**
 
-- path
-- comments
-- task success: measure with % passed
-- (time on task): measure with (M = _, sd = _)
-- ratings: measure with (M = _, sd = _)
+All six participants completed both tasks within the intended workflow, achieving a 100% success rate for both Task 1 (creating an alarm) and Task 2 (deleting an alarm). Self-assessments of usability and satisfaction (on a scale of 1 to 5) were high for both tasks, with Task 2 receiving slightly higher ratings than Task 1 on both metrics. 
+
+| Measure | Task 1 (Create) | Task 2 (Delete) |
+|---|---|---|
+| Task success | 6/6（100%) | 6/6 (100%) |
+| Ease of use | M = 4.33, SD = 1.03 | M = 4.67, SD = 0.82 |
+| Satisfaction | M = 4.00, SD = 0.89 | M = 4.17, SD = 0.75 |
 
 ## Conclusions
 

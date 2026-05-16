@@ -45,7 +45,9 @@ When asked how the prototype compared to the apps they currently use, 4 out of 6
 ## Conclusions
 The results of this study indicate that the core design of the prototype effectively supports the efficient management of multiple alarms. A 100% task success rate and consistently high ratings across both tasks confirm that the basic workflow is sound. Below, we first present the design elements supported by the data, followed by specific recommendations for improvement.
 
+**Aspects Affirmed to Remain As-Is**
 
+_The Concept of “Alarm Sets” as a Core Architectural Model_: Participants clearly appreciated the ability to configure a series of alarms as a single unit, rather than creating each alarm individually. p02 cited this as a clear improvement over the app they currently use, confirming that the central design decision carried over from Phase II was appropriate.
 
 ## Caveats
 

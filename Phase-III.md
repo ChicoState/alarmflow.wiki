@@ -49,6 +49,14 @@ The results of this study indicate that the core design of the prototype effecti
 
 _The Concept of “Alarm Sets” as a Core Architectural Model_: Participants clearly appreciated the ability to configure a series of alarms as a single unit, rather than creating each alarm individually. p02 cited this as a clear improvement over the app they currently use, confirming that the central design decision carried over from Phase II was appropriate.
 
+_Deletion flow_: The two-step deletion process (Delete button → Confirmation dialog) received the highest rating among all tasks (Usability M = 4.67). Participants described it as “easy to access” (p06) and easier than managing physical alarms (p05). No participants reported confusion or accidental deletions with this flow, indicating that the current confirmation pattern strikes an appropriate balance between safety and efficiency.
+
+_Visual simplicity of the main screen_: Multiple participants spontaneously praised the UI’s clarity (p03, p04). This restrained visual design should be maintained as the project moves into the development phase.
+
+**Recommended Changes**
+
+_Implementation of the manual time-setting flow and bug fixes for the dropdown menu_: The Figma prototype did not include a screen for switching from the clock picker to manual number entry. This omission may have contributed to the lower usability rating given by p05 in Task 1, who stated a clear preference for manual entry. Separately, the bug in the drop-down menu reported by p03 has been resolved.
+
 ## Caveats
 
 - low participate count

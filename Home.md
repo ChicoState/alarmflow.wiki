@@ -73,7 +73,7 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **AlarmFlow’s main workflow was validated.**
 
-- The create-alarm flow had a 100% task success rate, suggesting that users interrupted the basic start time, end time, and interval process.
+- The create-alarm flow had a 100% task success rate, suggesting that users understood the basic start time, end time, and interval process.
 
 **Deleting alarm sets was especially easy.**
 

@@ -30,6 +30,12 @@ All six participants completed both tasks within the intended workflow, achievin
 
 The variability in the ratings for Task 1 (SD = 1.03) was driven by two participants who rated usability as 3 out of 5. One of these ratings reflected a bug in the prototype rather than a design flaw; this participant reported that "the drop-down menu does not work." The other reflected a design preference; this participant stated that they "preferred to enter the time manually" rather than using a clock-style interface. Manual entry is in fact supported in the intended design: a keyboard icon on the time-setting screen toggles the input to numeric mode, consistent with the standard Android time picker pattern. However, the Figma prototype did not include the corresponding screen for this flow, so the manual entry mode was not reachable during the session. It is unclear from our notes whether the participant noticed the keyboard icon itself.
 
+**Qualitative Themes**
+
+Three recurring themes emerged from the think-aloud sessions and post-task comments.
+
+_Strengths_. Participants consistently noted that the core workflow was easy to understand and that, in scenarios involving multiple alarms, it was easier to use than the alarm app they currently use. Comments such as “It’s quite easy to understand” (p01), “It’s easy to use” (p02), and “The prototype made the task much easier” (p04) were observed across both tasks. Several participants clearly rated the prototype more favorably than their current solutions. p02 stated, “It’s actually better because I only need to set one set of alarms instead of multiple,” while p04 commented, “It’s excellent because it has so many features.” The delete function received particularly strong support; p05 pointed out that it was easier than managing a physical alarm clock, and p06 highly praised the “ease of access” for the delete operation.
+
 ## Conclusions
 
 

@@ -67,6 +67,28 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Executive Summary**
 
-!!!Put phase III Executive Summary here!!!
+**Users successfully completed the core tasks**
 
-[Full phase III report](https://github.com/ChicoState/alarmflow/wiki/Phase-III)
+>All 6 participants completed both prototype tasks: creating an alarm sequence and deleting an alarm set.
+
+**AlarmFlow’s main workflow was validated.**
+
+>The create-alarm flow achieved a 100% task success rate, suggesting that users understood the basic start time, end time, and interval process.
+
+**Deleting alarm sets was especially easy.**
+
+>Task 2 received the highest ratings, with users rating deletion as both easy to use and satisfying.
+
+**Most confusion came from prototype limits, not the core design.**
+
+>One participant had trouble because a Figma drop-down did not work, while another wanted manual time entry, a feature intended for the design but not fully built into the prototype.
+
+**The design should better show alternate input options.**
+
+>Future versions should make manual time entry more visible and ensure users can easily switch between clock-style and numeric input.
+
+**Findings are limited by the testing sample.**
+
+>Testing included only 6 participants from the class, so results may not represent the broader target user population. The Figma prototype also limited some interactions.
+
+(https://github.com/ChicoState/alarmflow/wiki/Phase-III)

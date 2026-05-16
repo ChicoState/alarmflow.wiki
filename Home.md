@@ -21,19 +21,19 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 **Executive Summary**
 
 **No competitor offers automatic multi-alarm generation.**
-> Among four competitor products examined in our Competitive Analysis, none could automatically generate multiple alarms from a start time, end time, and interval. This is AlarmFlow's key differentiator.
+- Among four competitor products examined in our Competitive Analysis, none could automatically generate multiple alarms from a start time, end time, and interval. This is AlarmFlow's key differentiator.
 
 **The biggest usability gap in current alarm apps is efficiency.**
-> Our Heuristic Evaluation of the iPhone Clock app found that managing multiple alarms requires creating each one individually, with no batch creation, batch deletion, or undo.
+- Our Heuristic Evaluation of the iPhone Clock app found that managing multiple alarms requires creating each one individually, with no batch creation, batch deletion, or undo.
 
 **Users across different lifestyles share the same core need.**
-> All three personas (college student, marketing manager, student athlete) struggle with the same problem: setting multiple alarms one by one is slow and unreliable. AlarmFlow's core feature directly addresses this universal need.
+- All three personas (college student, marketing manager, student athlete) struggle with the same problem: setting multiple alarms one by one is slow and unreliable. AlarmFlow's core feature directly addresses this universal need.
 
 **A 3-tap creation flow was sketched.**
-> We designed a hand-drawn flow in which users configure start time, end time, and interval in just three taps, addressing the inefficiencies found in the Heuristic Evaluation. These sketches will become the basis for Phase II wireframes.
+- We designed a hand-drawn flow in which users configure start time, end time, and interval in just three taps, addressing the inefficiencies found in the Heuristic Evaluation. These sketches will become the basis for Phase II wireframes.
 
 **Our research has limitations.**
-> We did not conduct user interviews or include paid competitor apps, and our heuristic scores may reflect the team's high technical proficiency.
+- We did not conduct user interviews or include paid competitor apps, and our heuristic scores may reflect the team's high technical proficiency.
 
 [Full phase I report](https://github.com/ChicoState/alarmflow/wiki/Phase-I)
 
@@ -43,23 +43,23 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Users were able to successfully complete tasks with the current design.**
 
-> All evaluators completed their assigned scenarios in the Cognitive Walkthroughs, proving that the flow of the alarm app is intuitive for new users.
+- All evaluators completed their assigned scenarios in the Cognitive Walkthroughs, proving that the flow of the alarm app is intuitive for new users.
 
 **Identified clarity issues with the usability.**
 
->Some users were confused with the "+" button and the term "interval" deeming both as ambiguous highlighting the lack of clarity, and commenting on the lack of navigation and error recovery options.
+- Some users were confused with the "+" button and the term "interval" deeming both as ambiguous highlighting the lack of clarity, and commenting on the lack of navigation and error recovery options.
 
 **Focusing on the design improvements from the feedback.**
 
->The wireframes moved to a dashboard-centered layout and clearer button labels in response to the walkthrough findings.
+- The wireframes moved to a dashboard-centered layout and clearer button labels in response to the walkthrough findings.
 
 **User feedback validated AlarmFlow's core value.**
 
->Informal feedback (n=11 responses) confirmed that users struggle with managing multiple alarms and snoozing, reinforcing the relevance of AlarmFlow's solution.
+- Informal feedback (n=11 responses) confirmed that users struggle with managing multiple alarms and snoozing, reinforcing the relevance of AlarmFlow's solution.
 
 **Feature scope was clarified through user input.**
 
->Feedback helped distinguish between requests already addressed by AlarmFlow (multi-alarm flows) and out-of-scope requests (e.g., timers, hands-free controls).
+- Feedback helped distinguish between requests already addressed by AlarmFlow (multi-alarm flows) and out-of-scope requests (e.g., timers, hands-free controls).
 
 [Full phase II report](https://github.com/ChicoState/alarmflow/wiki/Phase-II)
 
@@ -69,26 +69,26 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Users successfully completed the core tasks**
 
->All participants(n=6 responses) completed both prototype tasks of creating an alarm sequence and deleting an alarm set.
+- All participants(n=6 responses) completed both prototype tasks of creating an alarm sequence and deleting an alarm set.
 
 **AlarmFlow’s main workflow was validated.**
 
->The create-alarm flow had a 100% task success rate, suggesting that users interrupted the basic start time, end time, and interval process.
+- The create-alarm flow had a 100% task success rate, suggesting that users interrupted the basic start time, end time, and interval process.
 
 **Deleting alarm sets was especially easy.**
 
->The 2nd task received the highest ratings, with users rating deletion as both easy to use and satisfying.
+- The 2nd task received the highest ratings, with users rating deletion as both easy to use and satisfying.
 
 **Most confusion came from prototype limits, not the core design.**
 
->One participant had trouble because a Figma drop-down did not work, while another wanted manual time entry, a feature intended for the design but not fully built into the prototype.
+- One participant had trouble because a Figma drop-down did not work, while another wanted manual time entry, a feature intended for the design but not fully built into the prototype.
 
 **The design should better show alternate input options.**
 
->Future versions should make manual time entry more visible and ensure users can easily switch between clock-style and numeric input.
+- Future versions should make manual time entry more visible and ensure users can easily switch between clock-style and numeric input.
 
 **Findings are limited by the testing sample.**
 
->Testing a limited number of participants, the results may not represent the broader target user population. The Figma prototype also limited user interactions.
+- Testing a limited number of participants, the results may not represent the broader target user population. The Figma prototype also limited user interactions.
 
 [Full phase III report](https://github.com/ChicoState/alarmflow/wiki/Phase-III)

@@ -27,6 +27,8 @@ All six participants completed both tasks within the intended workflow, achievin
 | Ease of use | M = 4.33, SD = 1.03 | M = 4.67, SD = 0.82 |
 | Satisfaction | M = 4.00, SD = 0.89 | M = 4.17, SD = 0.75 |
 
+[Reference](https://docs.google.com/spreadsheets/d/1oTp4Ls-1BiF0FEUMyhbBWK6KWIh_b4ML/edit?usp=sharing&ouid=102898602159226990932&rtpof=true&sd=true)
+
 The variability in the ratings for Task 1 (SD = 1.03) was driven by two participants who rated usability as 3 out of 5. One of these ratings reflected a bug in the prototype rather than a design flaw; this participant reported that "the drop-down menu does not work." The other reflected a design preference; this participant stated that they "preferred to enter the time manually" rather than using a clock-style interface. Manual entry is in fact supported in the intended design: a keyboard icon on the time-setting screen toggles the input to numeric mode, consistent with the standard Android time picker pattern. However, the Figma prototype did not include the corresponding screen for this flow, so the manual entry mode was not reachable during the session. It is unclear from our notes whether the participant noticed the keyboard icon itself.
 
 **Qualitative Themes**

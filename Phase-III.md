@@ -59,6 +59,8 @@ _Visual simplicity of the main screen_: Multiple participants spontaneously prai
 
 _Implementation of the manual time-setting flow and bug fixes for the dropdown menu_: The Figma prototype did not include a screen for switching from the clock picker to manual number entry. This omission may have contributed to the lower usability rating given by p05 in Task 1, who stated a clear preference for manual entry. Separately, the bug in the drop-down menu reported by p03 has been resolved.
 
+_Addition of customization features most relevant to the use of multiple alarms_: The feature request most frequently raised by participants was the ability to upload custom alarm sounds (mentioned by p01, p03, and p04). In connection with this, p03 requested the ability to name alarms. Since this app’s core innovation is treating alarms as “sets,” implementing this request as a set-level naming feature (e.g., “Weekday Wake-up”) is most consistent with the app’s design idea.
+
 ## Caveats
 
 - low participate count

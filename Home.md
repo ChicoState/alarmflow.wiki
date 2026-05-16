@@ -69,15 +69,15 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Users successfully completed the core tasks**
 
->All 6 participants completed both prototype tasks: creating an alarm sequence and deleting an alarm set.
+>All participants(n=6 responses) completed both prototype tasks of creating an alarm sequence and deleting an alarm set.
 
 **AlarmFlow’s main workflow was validated.**
 
->The create-alarm flow achieved a 100% task success rate, suggesting that users understood the basic start time, end time, and interval process.
+>The create-alarm flow had a 100% task success rate, suggesting that users interrupted the basic start time, end time, and interval process.
 
 **Deleting alarm sets was especially easy.**
 
->Task 2 received the highest ratings, with users rating deletion as both easy to use and satisfying.
+>The 2nd task received the highest ratings, with users rating deletion as both easy to use and satisfying.
 
 **Most confusion came from prototype limits, not the core design.**
 
@@ -89,6 +89,6 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 **Findings are limited by the testing sample.**
 
->Testing included only 6 participants from the class, so results may not represent the broader target user population. The Figma prototype also limited some interactions.
+>Testing a limited number of participants, the results may not represent the broader target user population. The Figma prototype also limited user interactions.
 
 [Full phase III report](https://github.com/ChicoState/alarmflow/wiki/Phase-III)

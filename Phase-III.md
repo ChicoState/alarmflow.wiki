@@ -16,7 +16,6 @@ Task 1 was: Set an alarm starting at 6:00 AM, ending at 6:25 AM, with a 5-minute
 Task 2 was: Delete an existing alarm set from the alarm list
 
 
-
 ## Findings
 **Quantitative Results**
 
@@ -34,8 +33,9 @@ The variability in the ratings for Task 1 (SD = 1.03) was driven by two particip
 
 Three recurring themes emerged from the think-aloud sessions and post-task comments.
 
-_Strengths_. Participants consistently noted that the core workflow was easy to understand and that, in scenarios involving multiple alarms, it was easier to use than the alarm app they currently use. Comments such as “It’s quite easy to understand” (p01), “It’s easy to use” (p02), and “The prototype made the task much easier” (p04) were observed across both tasks. Several participants clearly rated the prototype more favorably than their current solutions. p02 stated, “It’s actually better because I only need to set one set of alarms instead of multiple,” while p04 commented, “It’s excellent because it has so many features.” The delete function received particularly strong support; p05 pointed out that it was easier than managing a physical alarm clock, and p06 highly praised the “ease of access” for the delete operation.
+_Strengths_: Participants consistently noted that the core workflow was easy to understand and that, in scenarios involving multiple alarms, it was easier to use than the alarm app they currently use. Comments such as “It’s quite easy to understand” (p01), “It’s easy to use” (p02), and “The prototype made the task much easier” (p04) were observed across both tasks. Several participants clearly rated the prototype more favorably than their current solutions. p02 stated, “It’s actually better because I only need to set one set of alarms instead of multiple,” while p04 commented, “It’s excellent because it has so many features.” The delete function received particularly strong support; p05 pointed out that it was easier than managing a physical alarm clock, and p06 highly praised the “ease of access” for the delete operation.
 
+_Interaction for entering the time_: The clock-style time picker was one of the few elements that participants expressed dissatisfaction with. One participant (p05) stated a clear preference for manually entering numerical values over an analog-style clock UI. Although the intended design supports switching to manual input mode, the corresponding screen transition was not implemented in the Figma prototype, so it was not possible to experience manual input mode during the session. It is unclear to what extent this limitation influenced the participant’s evaluation.
 ## Conclusions
 
 

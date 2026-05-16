@@ -91,4 +91,4 @@ AlarmFlow is designed in mind to ensure users wake up on time in the morning. Pe
 
 >Testing included only 6 participants from the class, so results may not represent the broader target user population. The Figma prototype also limited some interactions.
 
-(https://github.com/ChicoState/alarmflow/wiki/Phase-III)
+[Full phase III report](https://github.com/ChicoState/alarmflow/wiki/Phase-III)
